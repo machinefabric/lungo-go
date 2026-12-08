@@ -3,8 +3,8 @@
 package lungo
 
 // Version is the lungo release of this module.
-const Version = "1.131.83"
+const Version = "1.132.0"
 
-// EnforceVersion1_131_83 is referenced by the packages lungo 1.131.83 generates, which
+// EnforceVersion1_132_0 is referenced by the packages lungo 1.132.0 generates, which
 // build only with this module's version.
-const EnforceVersion1_131_83 = 0
+const EnforceVersion1_132_0 = 0
